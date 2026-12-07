@@ -8,6 +8,8 @@
 
 </div>
 
+> **Cảnh giác lừa đảo:** Ad **không nhận donate** dưới bất kỳ hình thức nào, kể cả tiền mặt hay chuyển khoản. Ai nhận "giùm" bằng cách gửi số tài khoản rồi chuyển lại cho ad đều là **giả mạo**, kể cả các mod, ad không chịu trách nhiệm. Nếu thấy acc ad nhắn xin donate thì chắc chắn acc đã bị hack, đạo hữu đừng chuyển.
+
 ## Uyên Sư Muội là gì?
 
 Uyên Sư Muội là bot tiên hiệp cho máy chủ Discord. Một bot gồm đủ:
