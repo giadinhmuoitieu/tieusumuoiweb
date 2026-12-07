@@ -6,189 +6,125 @@
   <title>Điều khoản Dịch vụ · Uyên Sư Muội</title>
   <meta name="description" content="Điều khoản Dịch vụ của bot Discord Uyên Sư Muội. Quy định quyền sử dụng, trách nhiệm và cam kết giữa người dùng và chủ sở hữu bot.">
   <meta property="og:title" content="Điều khoản Dịch vụ · Uyên Sư Muội">
-  <meta property="og:description" content="Điều khoản Dịch vụ của bot Discord Uyên Sư Muội.">
-  <meta property="og:image" content="icon/uyenmuoiavatar.png">
-  <meta property="og:type" content="website">
-
-  <!-- Favicon -->
+  <meta property="og:image" content="https://uyensumuoi.vercel.app/img/og.png">
+  <meta name="theme-color" content="#f4f2ec">
   <link rel="icon" type="image/png" href="icon/uyenmuoiavatar.png">
-
-  <!-- Single Approved Font: Manrope -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
-
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Cormorant+Garamond:wght@600;700&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <a href="#noi-dung" class="bo-qua">Chuyển đến nội dung chính</a>
 
-  <!-- Skip to Content for Accessibility -->
-  <a href="#main-content" class="skip-to-content caption-1">Chuyển đến nội dung chính</a>
-
-  <!-- Floating Navigation Bar -->
-  <div class="floating-nav-wrapper">
-    <nav class="floating-nav" aria-label="Điều hướng chính">
-      <a href="index.html" class="nav-brand">
-        <img src="icon/uyenmuoiavatar.png" alt="Ảnh đại diện Uyên Sư Muội" class="nav-brand-img">
-        <span class="title-3">Uyên Sư Muội</span>
-      </a>
-
-      <ul class="nav-links">
-        <li><a href="index.html" class="nav-link caption-1">Trang chủ</a></li>
-        <li><a href="terms.html" class="nav-link caption-1 active" style="color: var(--text-white);">Điều khoản</a></li>
-        <li><a href="privacy.html" class="nav-link caption-1">Quyền riêng tư</a></li>
-        <li><a href="https://discord.gg/XTPAAnubwZ" class="nav-link caption-1" target="_blank" rel="noopener noreferrer">Hỗ trợ</a></li>
-      </ul>
-
-      <div class="nav-actions">
-        <a href="https://discord.com/oauth2/authorize?client_id=1439814299907391498&scope=bot%20applications.commands&permissions=8"
-           class="interactive-btn btn-primary button-sm desktop-only" target="_blank" rel="noopener noreferrer">
-          Thêm bot ngay
-        </a>
-        <button id="nav-toggle-btn" class="nav-toggle-btn" aria-label="Mở bảng điều hướng" aria-expanded="false">
-          <svg width="24" height="24" viewBox="0 0 256 256" fill="currentColor">
-            <path d="M224,128a8,8,0,0,1-8,8H40a8,8,0,0,1,0-16H216A8,8,0,0,1,224,128ZM40,72H216a8,8,0,0,0,0-16H40a8,8,0,0,0,0,16ZM216,184H40a8,8,0,0,0,0,16H216a8,8,0,0,0,0-16Z"></path>
-          </svg>
-        </button>
-      </div>
+  <header class="thanh">
+    <a href="index.html" class="thanh-ten" aria-label="Uyên Sư Muội, về trang chủ">
+      <img src="icon/uyenmuoiavatar.png" alt="" width="36" height="36">
+      <span>Uyên Sư Muội</span>
+    </a>
+    <nav class="thanh-menu" aria-label="Điều hướng chính">
+      <a href="index.html">Trang chủ</a>
+      <a href="terms.html" aria-current="page">Điều khoản</a>
+      <a href="privacy.html">Bảo mật</a>
+      <a href="https://discord.gg/XTPAAnubwZ" target="_blank" rel="noopener">Hỗ trợ</a>
+      <a href="https://discord.com/oauth2/authorize?client_id=1439814299907391498&amp;scope=bot%20applications.commands&amp;permissions=8" class="nut nut-son nut-nho" target="_blank" rel="noopener">Mời bot</a>
     </nav>
-  </div>
+    <button class="thanh-mo" aria-label="Mở menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  </header>
 
-  <!-- Mobile Navigation Panel -->
-  <div id="mobile-nav-panel" class="mobile-nav-panel" aria-hidden="true">
-    <ul class="mobile-nav-links">
-      <li><a href="index.html" class="mobile-nav-link">Trang chủ</a></li>
-      <li><a href="terms.html" class="mobile-nav-link">Điều khoản dịch vụ</a></li>
-      <li><a href="privacy.html" class="mobile-nav-link">Chính sách quyền riêng tư</a></li>
-      <li><a href="https://discord.gg/XTPAAnubwZ" class="mobile-nav-link" target="_blank" rel="noopener noreferrer">Máy chủ hỗ trợ</a></li>
-    </ul>
-    <div style="display: flex; flex-direction: column; gap: var(--s-200);">
-      <a href="https://discord.com/oauth2/authorize?client_id=1439814299907391498&scope=bot%20applications.commands&permissions=8"
-         class="interactive-btn btn-primary button-md" target="_blank" rel="noopener noreferrer">
-        Thêm bot vào Discord
-      </a>
-    </div>
-  </div>
+  <section class="dau-nho">
+    <canvas class="dau-canh" data-canh="nho" aria-hidden="true"></canvas>
+    <h1>Điều khoản Dịch vụ của Uyên Sư Muội</h1>
+  </section>
 
-  <main id="main-content" class="legal-page-section container">
-    <div class="legal-card scroll-reveal">
-      <a href="index.html" class="legal-back-link caption-1">
-        <svg width="16" height="16" viewBox="0 0 256 256" fill="currentColor">
-          <path d="M224,128a8,8,0,0,1-8,8H59.31l58.35,58.34a8,8,0,0,1-11.32,11.32l-72-72a8,8,0,0,1,0-11.32l72-72a8,8,0,0,1,11.32,11.32L59.31,120H216A8,8,0,0,1,224,128Z"></path>
-        </svg>
-        <span>Quay về trang chủ</span>
-      </a>
+  <main id="noi-dung" class="van-ban">
+    <p class="ngay">Văn bản thỏa thuận dịch vụ giữa Chủ sở hữu Bot và Người dùng</p>
 
-      <header class="legal-header">
-        <h1 class="heading-3 legal-title">Điều khoản Dịch vụ của Uyên Sư Muội</h1>
-        <p class="body-5 legal-meta">
-          Văn bản thỏa thuận dịch vụ giữa Chủ sở hữu Bot và Người dùng
-        </p>
-      </header>
-
-      <article class="legal-content">
-        <p class="body-3">
+        <p>
           Điều khoản Dịch vụ này (sau đây gọi là “Thỏa thuận”) được thiết lập giữa <strong>Chủ sở hữu Bot</strong> và <strong>Người dùng</strong> của bot Discord Uyên Sư Muội (sau đây gọi là “Bot”).
         </p>
-        <p class="body-3">
+        <p>
           Bằng việc sử dụng Uyên Sư Muội, Người dùng xác nhận đã đọc, hiểu và đồng ý bị ràng buộc bởi các điều khoản trong Thỏa thuận này.<br>
           Nếu Người dùng không đồng ý với bất kỳ điều khoản nào, vui lòng ngừng sử dụng Bot ngay lập tức.
         </p>
-
         <h2>1. Quyền sử dụng Bot</h2>
-        <p class="body-3">
+        <p>
           Chủ sở hữu Bot cấp cho Người dùng quyền sử dụng Uyên Sư Muội trên cơ sở <strong>không độc quyền</strong>, <strong>không thể chuyển nhượng</strong>, và <strong>có giới hạn</strong>, chỉ nhằm mục đích cá nhân hoặc phi thương mại.
         </p>
-        <p class="body-3">
+        <p>
           Mọi quyền không được nêu rõ trong Thỏa thuận này đều thuộc về Chủ sở hữu Bot.
         </p>
-
         <h2>2. Hành vi bị cấm</h2>
-        <p class="body-3">Người dùng không được phép sử dụng Uyên Sư Muội cho các mục đích sau:</p>
+        <p>Người dùng không được phép sử dụng Uyên Sư Muội cho các mục đích sau:</p>
         <ul>
-          <li class="body-3">Vi phạm pháp luật, quy định hiện hành hoặc các chính sách của Discord</li>
-          <li class="body-3">Xâm phạm quyền và lợi ích hợp pháp của bên thứ ba</li>
-          <li class="body-3">Sử dụng Bot cho mục đích thương mại khi chưa có sự cho phép bằng văn bản từ Chủ sở hữu Bot</li>
-          <li class="body-3">Can thiệp, phá hoại, khai thác lỗ hổng hoặc làm gián đoạn hoạt động của Bot</li>
+          <li>Vi phạm pháp luật, quy định hiện hành hoặc các chính sách của Discord</li>
+          <li>Xâm phạm quyền và lợi ích hợp pháp của bên thứ ba</li>
+          <li>Sử dụng Bot cho mục đích thương mại khi chưa có sự cho phép bằng văn bản từ Chủ sở hữu Bot</li>
+          <li>Can thiệp, phá hoại, khai thác lỗ hổng hoặc làm gián đoạn hoạt động của Bot</li>
         </ul>
-
         <h2>3. Giới hạn trách nhiệm</h2>
-        <p class="body-3">
+        <p>
           Uyên Sư Muội được cung cấp trên cơ sở “nguyên trạng” và “có sẵn”.
         </p>
-        <p class="body-3">
+        <p>
           Chủ sở hữu Bot không chịu trách nhiệm đối với bất kỳ thiệt hại nào phát sinh từ việc sử dụng hoặc không thể sử dụng Bot, bao gồm nhưng không giới hạn ở mất dữ liệu, mất lợi nhuận hoặc các tổn thất vô hình khác.
         </p>
-
         <h2>4. Thay đổi và ngừng cung cấp dịch vụ</h2>
-        <p class="body-3">
+        <p>
           Chủ sở hữu Bot có quyền chỉnh sửa, tạm ngưng hoặc chấm dứt hoạt động của Uyên Sư Muội bất kỳ lúc nào mà không cần thông báo trước.
         </p>
-        <p class="body-3">
+        <p>
           Người dùng đồng ý rằng Chủ sở hữu Bot không chịu trách nhiệm đối với bất kỳ thay đổi, gián đoạn hoặc ngừng cung cấp dịch vụ nào.
         </p>
-
         <h2>5. Quyền sở hữu trí tuệ</h2>
-        <p class="body-3">
+        <p>
           Uyên Sư Muội và toàn bộ mã nguồn, nội dung, tính năng, thiết kế và quyền sở hữu trí tuệ liên quan thuộc quyền sở hữu độc quyền của Chủ sở hữu Bot.
         </p>
-        <p class="body-3">
+        <p>
           Người dùng không được sao chép, chỉnh sửa, phân phối, dịch ngược hoặc tạo sản phẩm phái sinh từ Bot nếu không có sự chấp thuận bằng văn bản.
         </p>
-
         <h2>6. Bồi thường</h2>
-        <p class="body-3">
+        <p>
           Người dùng đồng ý bồi thường và giữ cho Chủ sở hữu Bot và các bên liên quan không bị thiệt hại trước mọi khiếu nại, tổn thất, trách nhiệm hoặc chi phí phát sinh từ việc Người dùng vi phạm Thỏa thuận này hoặc sử dụng Uyên Sư Muội không đúng mục đích.
         </p>
-
         <h2>7. Chấm dứt</h2>
-        <p class="body-3">
+        <p>
           Thỏa thuận này có thể bị chấm dứt bởi bất kỳ bên nào vào bất kỳ thời điểm nào.
         </p>
-        <p class="body-3">
+        <p>
           Khi Thỏa thuận chấm dứt, Người dùng phải ngay lập tức ngừng sử dụng Uyên Sư Muội.
         </p>
-
         <h2>8. Luật áp dụng</h2>
-        <p class="body-3">
+        <p>
           Thỏa thuận này được điều chỉnh và giải thích theo pháp luật của <strong>Việt Nam</strong>.<br>
           Mọi tranh chấp phát sinh sẽ được giải quyết theo quy định pháp luật hiện hành.
         </p>
-
         <h2>9. Toàn bộ thỏa thuận</h2>
-        <p class="body-3">
+        <p>
           Thỏa thuận này cấu thành toàn bộ thỏa thuận giữa Người dùng và Chủ sở hữu Bot liên quan đến Uyên Sư Muội, và thay thế mọi thỏa thuận hoặc cam kết trước đó, dù bằng văn bản hay lời nói.
         </p>
-
         <hr>
-
-        <p class="body-3" style="color: var(--text-white); font-weight: 500;">
+        <p>
           Bằng việc tiếp tục sử dụng Uyên Sư Muội, Người dùng xác nhận đã đọc, hiểu và đồng ý tuân thủ toàn bộ các Điều khoản Dịch vụ này.
         </p>
-      </article>
-    </div>
+    <a href="index.html" class="quay-lai">Quay về trang chủ</a>
   </main>
 
-  <!-- Footer Section -->
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <div>
-        <p class="caption-1" style="color: var(--text-white); font-weight: 600;">Uyên Sư Muội</p>
-        <p class="caption-4" style="color: var(--text-dim); margin-top: var(--s-50);">
-          Bản quyền thuộc về Uyên Sư Muội Team. Không thuộc quyền sở hữu của Discord Inc.
-        </p>
-      </div>
-
-      <ul class="footer-links">
-        <li><a href="https://top.gg/bot/1439814299907391498" class="footer-link caption-2" target="_blank" rel="noopener noreferrer">Top.gg</a></li>
-        <li><a href="https://discord.gg/XTPAAnubwZ" class="footer-link caption-2" target="_blank" rel="noopener noreferrer">Discord Hỗ Trợ</a></li>
-        <li><a href="terms.html" class="footer-link caption-2" style="color: var(--text-white);">Điều khoản dịch vụ</a></li>
-        <li><a href="privacy.html" class="footer-link caption-2">Chính sách bảo mật</a></li>
-      </ul>
+  <footer class="chan chan-gon">
+    <canvas class="chan-canh" data-canh="dem" aria-hidden="true"></canvas>
+    <div class="chan-chu">
+      <nav class="chan-link" aria-label="Liên kết">
+        <a href="index.html">Trang chủ</a>
+        <a href="https://top.gg/vi/bot/1439814299907391498" target="_blank" rel="noopener">top.gg</a>
+        <a href="https://discord.gg/XTPAAnubwZ" target="_blank" rel="noopener">Máy chủ hỗ trợ</a>
+        <a href="terms.html">Điều khoản dịch vụ</a>
+        <a href="privacy.html">Chính sách bảo mật</a>
+      </nav>
+      <p class="chan-nho">Uyên Sư Muội không thuộc quyền sở hữu của Discord Inc.</p>
     </div>
   </footer>
 
-  <script src="script.js"></script>
+  <script src="js/tranh.js"></script>
+  <script src="js/trang.js"></script>
 </body>
 </html>
-

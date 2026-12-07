@@ -3,490 +3,188 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Uyên Sư Muội · Bot Tu Tiên Discord Chuẩn Tiên Hiệp</title>
-  <meta name="description" content="Khám phá thế giới tu chân kỳ ảo cùng Uyên Sư Muội. Đột phá cảnh giới, săn boss thế giới, tranh đoạt tông môn ngay trên Discord.">
-  <meta property="og:title" content="Uyên Sư Muội · Bot Tu Tiên Discord">
-  <meta property="og:description" content="Bot Discord tu tiên hàng đầu Việt Nam. Khám phá bí cảnh, rèn trang bị và giao lưu đạo hữu toàn quốc.">
-  <meta property="og:image" content="icon/uyenmuoiavatar.png">
+  <title>Uyên Sư Muội · Bot tiên hiệp cho Discord: Tu Tiên, Ma Sói, Minigame</title>
+  <meta name="description" content="Uyên Sư Muội là bot tiên hiệp cho máy chủ Discord: Tu Tiên cày mỗi ngày, Ma Sói có bot làm quản trò, 6 minigame chơi nhóm, Chat Thế Giới và Confession ẩn danh.">
+  <meta property="og:title" content="Uyên Sư Muội · Bot tiên hiệp cho Discord">
+  <meta property="og:description" content="Tu Tiên, Ma Sói, 6 minigame chơi nhóm. Chơi bằng lệnh gạch chéo, giao diện là ảnh vẽ riêng.">
+  <meta property="og:image" content="https://uyensumuoi.vercel.app/img/og.png">
+  <meta property="og:url" content="https://uyensumuoi.vercel.app/">
   <meta property="og:type" content="website">
-
-  <!-- Favicon -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#f4f2ec">
   <link rel="icon" type="image/png" href="icon/uyenmuoiavatar.png">
 
-  <!-- Single Approved Font: Manrope (B1) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
-
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Cormorant+Garamond:wght@600;700&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=LXGW+WenKai+TC&text=%E4%BB%99%E8%81%96%E9%81%93&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <a href="#noi-dung" class="bo-qua">Chuyển đến nội dung chính</a>
 
-  <!-- Skip to Content for Accessibility (B10) -->
-  <a href="#main-content" class="skip-to-content caption-1">Chuyển đến nội dung chính</a>
-
-  <!-- Floating Navigation Bar (B7) -->
-  <div class="floating-nav-wrapper">
-    <nav class="floating-nav" aria-label="Điều hướng chính">
-      <a href="#" class="nav-brand">
-        <img src="icon/uyenmuoiavatar.png" alt="Ảnh đại diện Uyên Sư Muội" class="nav-brand-img">
-        <span class="title-3">Uyên Sư Muội</span>
-      </a>
-
-      <ul class="nav-links">
-        <li><a href="#gioi-thieu" class="nav-link caption-1">Giới thiệu</a></li>
-        <li><a href="#tinh-nang" class="nav-link caption-1">Tính năng</a></li>
-        <li><a href="#huong-dan" class="nav-link caption-1">Cách chơi</a></li>
-        <li><a href="#cong-dong" class="nav-link caption-1">Cộng đồng</a></li>
-        <li><a href="#faq" class="nav-link caption-1">Hỏi đáp</a></li>
-      </ul>
-
-      <div class="nav-actions">
-        <a href="https://discord.com/oauth2/authorize?client_id=1439814299907391498&scope=bot%20applications.commands&permissions=8"
-           class="interactive-btn btn-primary button-sm desktop-only" target="_blank" rel="noopener noreferrer">
-          Thêm bot ngay
-        </a>
-        <button id="nav-toggle-btn" class="nav-toggle-btn" aria-label="Mở bảng điều hướng" aria-expanded="false">
-          <svg width="24" height="24" viewBox="0 0 256 256" fill="currentColor">
-            <path d="M224,128a8,8,0,0,1-8,8H40a8,8,0,0,1,0-16H216A8,8,0,0,1,224,128ZM40,72H216a8,8,0,0,0,0-16H40a8,8,0,0,0,0,16ZM216,184H40a8,8,0,0,0,0,16H216a8,8,0,0,0,0-16Z"></path>
-          </svg>
-        </button>
-      </div>
+  <header class="thanh">
+    <a href="#" class="thanh-ten" aria-label="Uyên Sư Muội, về đầu trang">
+      <img src="icon/uyenmuoiavatar.png" alt="" width="36" height="36">
+      <span>Uyên Sư Muội</span>
+    </a>
+    <nav class="thanh-menu" aria-label="Điều hướng chính">
+      <a href="#tro-choi">Trò chơi</a>
+      <a href="#tien-ich">Tiện ích</a>
+      <a href="#bat-dau">Bắt đầu</a>
+      <a href="#hoi-dap">Hỏi đáp</a>
+      <a href="https://discord.com/oauth2/authorize?client_id=1439814299907391498&scope=bot%20applications.commands&permissions=8" class="nut nut-son nut-nho" target="_blank" rel="noopener">Mời bot</a>
     </nav>
-  </div>
+    <button class="thanh-mo" aria-label="Mở menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  </header>
 
-  <!-- Mobile Navigation Panel (B7) -->
-  <div id="mobile-nav-panel" class="mobile-nav-panel" aria-hidden="true">
-    <ul class="mobile-nav-links">
-      <li><a href="#gioi-thieu" class="mobile-nav-link">Giới thiệu</a></li>
-      <li><a href="#tinh-nang" class="mobile-nav-link">Tính năng</a></li>
-      <li><a href="#huong-dan" class="mobile-nav-link">Cách chơi</a></li>
-      <li><a href="#cong-dong" class="mobile-nav-link">Cộng đồng</a></li>
-      <li><a href="#faq" class="mobile-nav-link">Hỏi đáp</a></li>
-    </ul>
-    <div style="display: flex; flex-direction: column; gap: var(--s-200);">
-      <a href="https://discord.com/oauth2/authorize?client_id=1439814299907391498&scope=bot%20applications.commands&permissions=8"
-         class="interactive-btn btn-primary button-md" target="_blank" rel="noopener noreferrer">
-        Mời Uyên Muội vào Discord
-      </a>
-      <a href="https://top.gg/bot/1439814299907391498"
-         class="interactive-btn btn-secondary button-md" target="_blank" rel="noopener noreferrer">
-        Trang Top.gg
-      </a>
+  <section class="dau" aria-label="Giới thiệu">
+    <canvas class="dau-canh" data-canh="ngay" aria-hidden="true"></canvas>
+    <div class="dau-chu">
+      <p class="nhan">Bot tiên hiệp cho máy chủ Discord</p>
+      <h1>Uyên Sư Muội <canvas class="an" data-seal="仙" aria-hidden="true"></canvas></h1>
+      <p class="dau-phu">Tu Tiên <i>·</i> Ma Sói <i>·</i> Minigame</p>
+      <p class="dau-mo">Một bot gồm đủ Tu Tiên cày mỗi ngày, Ma Sói có bot làm quản trò và 6 minigame chơi nhóm. Mọi thứ chơi bằng lệnh gạch chéo, giao diện là ảnh vẽ riêng.</p>
+      <div class="dau-nut">
+        <a href="https://discord.com/oauth2/authorize?client_id=1439814299907391498&scope=bot%20applications.commands&permissions=8" class="nut nut-son" target="_blank" rel="noopener">Mời vào máy chủ</a>
+        <a href="https://discord.gg/XTPAAnubwZ" class="nut nut-muc" target="_blank" rel="noopener">Máy chủ hỗ trợ</a>
+      </div>
+      <a class="dau-vote" href="https://top.gg/vi/bot/1439814299907391498" target="_blank" rel="noopener">Bình chọn cho Uyên Sư Muội trên top.gg</a>
     </div>
-  </div>
+    <a href="#noi-dung" class="dau-cuon" aria-label="Cuộn xuống"><span></span></a>
+  </section>
 
-  <main id="main-content">
-    <!-- Hero Section (B5) -->
-    <section id="gioi-thieu" class="hero-section container">
-      <div class="hero-badge">
-        <span class="badge-dot"></span>
-        <span class="caption-4">Bot Tu Tiên Thế Hệ Mới Cho Discord</span>
-      </div>
+  <main id="noi-dung">
+    <aside class="canh-bao lo" role="note">
+      <strong>Cảnh giác lừa đảo</strong>
+      <p>Ad <b>không nhận donate</b> dưới bất kỳ hình thức nào, kể cả tiền mặt hay chuyển khoản. Ai nhận "giùm" bằng cách gửi số tài khoản rồi chuyển lại cho ad đều là <b>giả mạo</b>, kể cả các mod. Nếu thấy acc ad nhắn xin donate thì chắc chắn acc đã bị hack, đạo hữu đừng chuyển.</p>
+    </aside>
 
-      <h1 class="heading-1 hero-title">
-        Thế giới tu tiên chân thực ngay trong Discord của bạn
-      </h1>
-
-      <p class="body-2 hero-subtitle">
-        Cùng Uyên Sư Muội khai mở linh căn, săn boss thế giới, tu luyện và xây dựng tông môn lớn mạnh cùng hàng nghìn đạo hữu khắp nơi.
-      </p>
-
-      <div class="hero-actions">
-        <a href="https://discord.com/oauth2/authorize?client_id=1439814299907391498&scope=bot%20applications.commands&permissions=8"
-           class="interactive-btn btn-primary button-md" target="_blank" rel="noopener noreferrer">
-          <svg width="20" height="20" viewBox="0 0 256 256" fill="currentColor">
-            <path d="M208,32H48A24,24,0,0,0,24,56V208a16,16,0,0,0,26.46,12.16L80.3,192H208a24,24,0,0,0,24-24V56A24,24,0,0,0,208,32Zm-44,112a16,16,0,1,1,16-16A16,16,0,0,1,164,144Zm-72,0a16,16,0,1,1,16-16A16,16,0,0,1,92,144Z"></path>
-          </svg>
-          <span>Thêm bot vào Discord</span>
-        </a>
-        <a href="https://top.gg/bot/1439814299907391498"
-           class="interactive-btn btn-secondary button-md" target="_blank" rel="noopener noreferrer">
-          <svg width="20" height="20" viewBox="0 0 256 256" fill="currentColor">
-            <path d="M239.2,97.29a16,16,0,0,0-13.81-11L166,81.17l-25.75-55.7a16,16,0,0,0-28.52,0L86,81.17,27.06,86.31a16,16,0,0,0-9,27.76L62.77,153,51.13,212.14a16,16,0,0,0,23.52,17.09L128,198.51l53.35,30.72A16,16,0,0,0,204.87,212L193.23,153l44.7-39A16,16,0,0,0,239.2,97.29Z"></path>
-          </svg>
-          <span>Bình chọn trên Top.gg</span>
-        </a>
-      </div>
-
-      <div class="hero-proof-line caption-1">
-        <svg width="16" height="16" viewBox="0 0 256 256" fill="#10B981">
-          <path d="M229.66,77.66l-128,128a8,8,0,0,1-11.32,0l-56-56a8,8,0,0,1,11.32-11.32L96,188.69,218.34,66.34a8,8,0,0,1,11.32,11.32Z"></path>
-        </svg>
-        <span>Hoạt động ổn định liên tục trên hơn 500 máy chủ</span>
-      </div>
-
-      <!-- Hero Visual Card -->
-      <div class="hero-preview-card scroll-reveal">
-        <div class="hero-card-inner">
-          <div class="bot-profile">
-            <img src="icon/uyenmuoiavatar.png" alt="Ảnh Uyên Sư Muội" class="bot-avatar-large">
-            <div>
-              <h2 class="title-2" style="color: var(--text-white);">Uyên Sư Muội</h2>
-              <p class="caption-2" style="color: var(--text-muted);">Trợ thủ đồng hành tu chân Discord</p>
-              <div class="bot-meta-tags">
-                <span class="caption-4 meta-tag">Trực tuyến</span>
-                <span class="caption-4 meta-tag">Slash Command</span>
-                <span class="caption-4 meta-tag">Tiếng Việt 100%</span>
-              </div>
-            </div>
-          </div>
-          <a href="https://discord.gg/XTPAAnubwZ"
-             class="interactive-btn btn-gold button-sm" target="_blank" rel="noopener noreferrer">
-            Máy chủ hỗ trợ
-          </a>
-        </div>
+    <section id="tro-choi" class="phan">
+      <header class="phan-dau lo">
+        <p class="phan-nhan">Game lớn</p>
+        <h2>Hai con đường chính</h2>
+      </header>
+      <div class="luoi-lon">
+        <article class="the the-lon lo">
+          <canvas class="bieu" data-emb="tutien" aria-hidden="true"></canvas>
+          <h3>Tu Tiên</h3>
+          <p>Bắt đầu từ Luyện Khí, tu luyện và đột phá qua từng cảnh giới, vượt lôi kiếp.</p>
+          <ul>
+            <li>Bí Cảnh, Boss Thế Giới đánh cùng cả máy chủ, Đổ Phường thử vận</li>
+            <li>Tông Môn, Tiên Cư, nuôi linh thú, luyện đan, rèn pháp bảo</li>
+            <li>Lên Hợp Thể mở ra <b>Linh Giới</b>: trận linh khí ngũ hành, Xếp Chiêu thần thông, Bí Cảnh tổ đội, Luận Đạo</li>
+          </ul>
+          <code class="lenh">/tutien</code>
+        </article>
+        <article class="the the-lon lo">
+          <canvas class="bieu" data-emb="masoi" aria-hidden="true"></canvas>
+          <h3>Ma Sói</h3>
+          <p>Mở sảnh ngay trong kênh, bot chia vai, dẫn ngày đêm và đếm phiếu.</p>
+          <ul>
+            <li>Sói có kênh riêng để bàn bạc trong đêm</li>
+            <li>Dân làng mua đồ ở Cửa Hàng Làng</li>
+            <li>Người chơi giỏi có tên trên <b>Bảng Uy Danh</b></li>
+          </ul>
+          <code class="lenh">/masoi</code>
+        </article>
       </div>
     </section>
 
-    <!-- B11. Mandatory Tagline Reveal Section -->
-    <section class="tagline-reveal-section">
-      <div class="tagline-container">
-        <p class="heading-3 tagline-text" id="tagline-block">
-          <span class="tagline-word">Một</span>
-          <span class="tagline-word">thế</span>
-          <span class="tagline-word">giới</span>
-          <span class="tagline-word">tu</span>
-          <span class="tagline-word">chân</span>
-          <span class="tagline-word">kỳ</span>
-          <span class="tagline-word">ảo</span>
-          <span class="tagline-word">và</span>
-          <span class="tagline-word">sôi</span>
-          <span class="tagline-word">động.</span>
-          <span class="tagline-word">Nơi</span>
-          <span class="tagline-word">mỗi</span>
-          <span class="tagline-word">quyết</span>
-          <span class="tagline-word">định</span>
-          <span class="tagline-word">của</span>
-          <span class="tagline-word">đạo</span>
-          <span class="tagline-word">hữu</span>
-          <span class="tagline-word">đều</span>
-          <span class="tagline-word">tạo</span>
-          <span class="tagline-word">nên</span>
-          <span class="tagline-word">truyền</span>
-          <span class="tagline-word">kỳ</span>
-          <span class="tagline-word">riêng</span>
-          <span class="tagline-word">biệt.</span>
-        </p>
+    <canvas class="nui" data-nui="3" aria-hidden="true"></canvas>
+
+    <section class="phan phan-nen">
+      <header class="phan-dau lo">
+        <p class="phan-nhan">Minigame</p>
+        <h2>Chơi cùng bạn bè</h2>
+      </header>
+      <div class="luoi-nho">
+        <article class="the lo"><canvas class="bieu" data-emb="dovui" aria-hidden="true"></canvas><h3>Đố Vui</h3><p>7 chủ đề, 20 câu mỗi ngày, Bảng Vàng Thi Đua và Nhà Sách đồ trang trí.</p><code class="lenh">/dovui</code></article>
+        <article class="the lo"><canvas class="bieu" data-emb="noihaylam" aria-hidden="true"></canvas><h3>Nói Hay Làm</h3><p>Tiệc Quay Chai, tự chọn Nói Thật hay Dám Làm, có Bảng Gan Dạ.</p><code class="lenh">/noihaylam</code></article>
+        <article class="the lo"><canvas class="bieu" data-emb="cotyphu" aria-hidden="true"></canvas><h3>Cờ Tỷ Phú</h3><p>Du lịch 34 tỉnh thành, mua đất, xây Resort, ai giàu nhất là Tỷ Phú.</p><code class="lenh">/cotyphu</code></article>
+        <article class="the lo"><canvas class="bieu" data-emb="meochan" aria-hidden="true"></canvas><h3>Mèo Chan</h3><p>Đánh bài mèo, Đại Ca quạu quá 10 thì bị chan, trụ cuối là Trùm Chan.</p><code class="lenh">/meochan</code></article>
+        <article class="the lo"><canvas class="bieu" data-emb="daomeo" aria-hidden="true"></canvas><h3>Đảo Mèo</h3><p>4 đến 12 mèo sinh tồn, gom cá, nước, gỗ, đóng bè trước khi bão tới.</p><code class="lenh">/daomeo</code></article>
+        <article class="the lo"><canvas class="bieu" data-emb="bangmeo" aria-hidden="true"></canvas><h3>Băng Mèo Phố</h3><p>Xây băng đàn em, hạ 3 trùm hoặc gom đủ 5 hội để làm Trùm Hẻm.</p><code class="lenh">/bangmeo</code></article>
       </div>
     </section>
 
-    <!-- Core Platforms: Top.gg & Discord (User Focus) -->
-    <section id="cong-dong" class="platform-section container">
-      <div class="section-header">
-        <h2 class="heading-2">Kết nối cộng đồng và xếp hạng</h2>
-        <p class="body-3 section-subtitle">
-          Khám phá hệ sinh thái toàn diện của Uyên Sư Muội trên cổng xếp hạng Top.gg và máy chủ Discord chính thức.
-        </p>
-      </div>
-
-      <div class="platform-grid">
-        <!-- Top.gg Card -->
-        <div class="platform-card scroll-reveal">
-          <div>
-            <div class="platform-header">
-              <img src="icon/top-gg.png" alt="Logo Top.gg" class="platform-icon">
-              <div>
-                <h3 class="title-1">Top.gg Cổng Bình Chọn</h3>
-                <span class="caption-2" style="color: var(--text-dim);">Xếp hạng bot quốc tế</span>
-              </div>
-            </div>
-            <p class="body-5" style="color: var(--text-muted); margin-top: var(--s-200); margin-bottom: var(--s-200);">
-              Bình chọn cho Uyên Sư Muội trên Top.gg để nhận phúc lợi hằng ngày và giúp bot thăng hạng.
-            </p>
-            <ul class="platform-features">
-              <li class="platform-feature-item caption-1">
-                <svg width="16" height="16" viewBox="0 0 256 256" fill="currentColor">
-                  <path d="M128,24A104,104,0,1,0,232,128,104.11,104.11,0,0,0,128,24Zm45.66,85.66-56,56a8,8,0,0,1-11.32,0l-24-24a8,8,0,0,1,11.32-11.32L112,148.69l50.34-50.35a8,8,0,0,1,11.32,11.32Z"></path>
-                </svg>
-                <span>Nhận phúc lợi tu tiên hằng ngày khi bình chọn</span>
-              </li>
-              <li class="platform-feature-item caption-1">
-                <svg width="16" height="16" viewBox="0 0 256 256" fill="currentColor">
-                  <path d="M128,24A104,104,0,1,0,232,128,104.11,104.11,0,0,0,128,24Zm45.66,85.66-56,56a8,8,0,0,1-11.32,0l-24-24a8,8,0,0,1,11.32-11.32L112,148.69l50.34-50.35a8,8,0,0,1,11.32,11.32Z"></path>
-                </svg>
-                <span>Góp phần thăng hạng bot trên danh bạ Discord thế giới</span>
-              </li>
-              <li class="platform-feature-item caption-1">
-                <svg width="16" height="16" viewBox="0 0 256 256" fill="currentColor">
-                  <path d="M128,24A104,104,0,1,0,232,128,104.11,104.11,0,0,0,128,24Zm45.66,85.66-56,56a8,8,0,0,1-11.32,0l-24-24a8,8,0,0,1,11.32-11.32L112,148.69l50.34-50.35a8,8,0,0,1,11.32,11.32Z"></path>
-                </svg>
-                <span>Xem đánh giá thực tế từ cộng đồng người chơi</span>
-              </li>
-            </ul>
-          </div>
-          <a href="https://top.gg/bot/1439814299907391498"
-             class="interactive-btn btn-secondary button-md" target="_blank" rel="noopener noreferrer">
-            Xem hồ sơ trên Top.gg
-          </a>
-        </div>
-
-        <!-- Discord Support Server Card -->
-        <div class="platform-card scroll-reveal">
-          <div>
-            <div class="platform-header">
-              <img src="icon/discord-logo.png" alt="Logo Discord" class="platform-icon">
-              <div>
-                <h3 class="title-1">Máy Chủ Discord Hỗ Trợ</h3>
-                <span class="caption-2" style="color: var(--text-dim);">Cộng đồng tu sĩ chính thức</span>
-              </div>
-            </div>
-            <p class="body-5" style="color: var(--text-muted); margin-top: var(--s-200); margin-bottom: var(--s-200);">
-              Tham gia máy chủ cộng đồng để thảo luận chiến thuật, giao lưu tông môn và nhận trợ giúp từ đội ngũ phát triển.
-            </p>
-            <ul class="platform-features">
-              <li class="platform-feature-item caption-1">
-                <svg width="16" height="16" viewBox="0 0 256 256" fill="currentColor">
-                  <path d="M128,24A104,104,0,1,0,232,128,104.11,104.11,0,0,0,128,24Zm45.66,85.66-56,56a8,8,0,0,1-11.32,0l-24-24a8,8,0,0,1,11.32-11.32L112,148.69l50.34-50.35a8,8,0,0,1,11.32,11.32Z"></path>
-                </svg>
-                <span>Hỗ trợ giải đáp thắc mắc và sửa lỗi nhanh chóng</span>
-              </li>
-              <li class="platform-feature-item caption-1">
-                <svg width="16" height="16" viewBox="0 0 256 256" fill="currentColor">
-                  <path d="M128,24A104,104,0,1,0,232,128,104.11,104.11,0,0,0,128,24Zm45.66,85.66-56,56a8,8,0,0,1-11.32,0l-24-24a8,8,0,0,1,11.32-11.32L112,148.69l50.34-50.35a8,8,0,0,1,11.32,11.32Z"></path>
-                </svg>
-                <span>Cập nhật tính năng mới và thông báo bảo trì sớm nhất</span>
-              </li>
-              <li class="platform-feature-item caption-1">
-                <svg width="16" height="16" viewBox="0 0 256 256" fill="currentColor">
-                  <path d="M128,24A104,104,0,1,0,232,128,104.11,104.11,0,0,0,128,24Zm45.66,85.66-56,56a8,8,0,0,1-11.32,0l-24-24a8,8,0,0,1,11.32-11.32L112,148.69l50.34-50.35a8,8,0,0,1,11.32,11.32Z"></path>
-                </svg>
-                <span>Gặp gỡ và tỉ thí cùng hàng ngàn đạo hữu hoạt động mỗi ngày</span>
-              </li>
-            </ul>
-          </div>
-          <a href="https://discord.gg/XTPAAnubwZ"
-             class="interactive-btn btn-primary button-md" target="_blank" rel="noopener noreferrer">
-            Gia nhập máy chủ hỗ trợ
-          </a>
-        </div>
-      </div>
+    <section id="tien-ich" class="phan">
+      <header class="phan-dau lo">
+        <p class="phan-nhan">Tiện ích</p>
+        <h2>Cho máy chủ của bạn</h2>
+      </header>
+      <dl class="tien-ich lo">
+        <div><dt><code class="lenh">/chatthegioi</code></dt><dd>Nối một kênh vào Chat Thế Giới, trò chuyện với người chơi ở các máy chủ khác.</dd></div>
+        <div><dt><code class="lenh">/confession</code></dt><dd>Cài kênh Confession gửi ẩn danh, có kênh duyệt bài.</dd></div>
+        <div><dt><code class="lenh">/bangxephang</code></dt><dd>Bảng xếp hạng Ma Sói, Cờ Tỷ Phú, Mèo Chan, Đảo Mèo.</dd></div>
+        <div><dt><code class="lenh">/fixbug</code></dt><dd>Gỡ ván Ma Sói bị kẹt và dọn kênh tạm.</dd></div>
+        <div><dt><code class="lenh">/huongdan</code></dt><dd>Ảnh hướng dẫn toàn bộ lệnh.</dd></div>
+      </dl>
     </section>
 
-    <!-- Benefits Section (A2, B8: Outcome-driven) -->
-    <section id="tinh-nang" class="benefits-section">
-      <div class="container">
-        <div class="section-header">
-          <h2 class="heading-2">Đặc sắc hệ thống tu tiên</h2>
-          <p class="body-3 section-subtitle">
-            Hệ thống gameplay sâu sắc mang lại không khí tu chân cuốn hút cho máy chủ Discord của bạn.
-          </p>
-        </div>
+    <canvas class="nui" data-nui="8" aria-hidden="true"></canvas>
 
-        <div class="benefits-grid">
-          <div class="benefit-card scroll-reveal">
-            <div class="benefit-icon-box">
-              <svg width="24" height="24" viewBox="0 0 256 256" fill="currentColor">
-                <path d="M224,128a96,96,0,1,1-96-96A96,96,0,0,1,224,128Z"></path>
-              </svg>
-            </div>
-            <h3 class="title-1">Cảnh giới và đột phá</h3>
-            <p class="body-5" style="color: var(--text-muted);">
-              Trải nghiệm hành trình từ Luyện Khí đến Chân Tiên với cơ chế độ kiếp chân thực và tỷ lệ thành bại kịch tính.
-            </p>
-          </div>
-
-          <div class="benefit-card scroll-reveal">
-            <div class="benefit-icon-box">
-              <svg width="24" height="24" viewBox="0 0 256 256" fill="currentColor">
-                <path d="M208,32H48A16,16,0,0,0,32,48V208a16,16,0,0,0,16,16H208a16,16,0,0,0,16-16V48A16,16,0,0,0,208,32Z"></path>
-              </svg>
-            </div>
-            <h3 class="title-1">Bí cảnh và săn boss</h3>
-            <p class="body-5" style="color: var(--text-muted);">
-              Phối hợp cùng đạo hữu trong máy chủ để chinh phục hung thú bí cảnh, thu thập thiên tài địa bảo quý hiếm.
-            </p>
-          </div>
-
-          <div class="benefit-card scroll-reveal">
-            <div class="benefit-icon-box">
-              <svg width="24" height="24" viewBox="0 0 256 256" fill="currentColor">
-                <path d="M128,16a88.1,88.1,0,0,0-88,88c0,75.3,80,131.66,83.41,134a8,8,0,0,0,9.18,0c3.41-2.34,83.41-58.7,83.41-134A88.1,88.1,0,0,0,128,16Z"></path>
-              </svg>
-            </div>
-            <h3 class="title-1">Tông môn và đấu pháp</h3>
-            <p class="body-5" style="color: var(--text-muted);">
-              Thành lập tông môn riêng, chiêu mộ đệ tử và tham gia tranh tài liên server để khẳng định uy danh môn phái.
-            </p>
-          </div>
-        </div>
-      </div>
+    <section id="bat-dau" class="phan phan-nen">
+      <header class="phan-dau lo">
+        <p class="phan-nhan">Nhập môn</p>
+        <h2>Bắt đầu trong 3 bước</h2>
+      </header>
+      <ol class="buoc">
+        <li class="lo"><span class="buoc-so">1</span><h3>Mời bot</h3><p><a href="https://discord.com/oauth2/authorize?client_id=1439814299907391498&scope=bot%20applications.commands&permissions=8" target="_blank" rel="noopener">Mời Uyên Sư Muội</a> vào máy chủ của bạn.</p></li>
+        <li class="lo"><span class="buoc-so">2</span><h3>Xem lệnh</h3><p>Gõ <code class="lenh">/huongdan</code> để xem toàn bộ lệnh.</p></li>
+        <li class="lo"><span class="buoc-so">3</span><h3>Vào chơi</h3><p>Gõ <code class="lenh">/tutien</code> để nhập môn, hoặc <code class="lenh">/masoi</code> để rủ cả kênh vào một ván.</p></li>
+      </ol>
     </section>
 
-    <!-- How It Works Section (A2: 3 steps) -->
-    <section id="huong-dan" class="steps-section container">
-      <div class="section-header">
-        <h2 class="heading-2">Bắt đầu hành trình trong ba bước</h2>
-        <p class="body-3 section-subtitle">
-          Khởi đầu con đường tu đạo đơn giản chỉ với vài thao tác cơ bản ngay trên Discord.
-        </p>
-      </div>
-
-      <div class="steps-grid">
-        <div class="step-card scroll-reveal">
-          <div class="step-number title-1">Bước 01</div>
-          <h3 class="title-2" style="margin-bottom: var(--s-100);">Mời bot vào máy chủ</h3>
-          <p class="body-6" style="color: var(--text-muted);">
-            Nhấn nút thêm bot và chọn máy chủ Discord của bạn để cấp quyền hoạt động.
-          </p>
-        </div>
-
-        <div class="step-card scroll-reveal">
-          <div class="step-number title-1">Bước 02</div>
-          <h3 class="title-2" style="margin-bottom: var(--s-100);">Khai mở linh căn</h3>
-          <p class="body-6" style="color: var(--text-muted);">
-            Sử dụng lệnh kiểm tra khởi đầu để thức tỉnh linh căn và nhận túi quà tân thủ.
-          </p>
-        </div>
-
-        <div class="step-card scroll-reveal">
-          <div class="step-number title-1">Bước 03</div>
-          <h3 class="title-2" style="margin-bottom: var(--s-100);">Tu luyện và tranh tài</h3>
-          <p class="body-6" style="color: var(--text-muted);">
-            Hàng ngày tích lũy tu vi, săn lùng bảo vật và ghi danh trên bảng vàng tu đạo.
-          </p>
-        </div>
-      </div>
-    </section>
-
-    <!-- FAQ Section (A2, A4: 6 questions) -->
-    <section id="faq" class="faq-section container">
-      <div class="section-header">
-        <h2 class="heading-2">Câu hỏi thường gặp</h2>
-        <p class="body-3 section-subtitle">
-          Giải đáp các thắc mắc phổ biến nhất khi sử dụng bot Uyên Sư Muội.
-        </p>
-      </div>
-
-      <div class="faq-list">
-        <div class="faq-item">
-          <button class="faq-question title-3" aria-expanded="false">
-            <span>Bot Uyên Sư Muội có hoàn toàn miễn phí không?</span>
-            <svg class="faq-chevron" width="20" height="20" viewBox="0 0 256 256" fill="currentColor">
-              <path d="M213.66,101.66l-80,80a8,8,0,0,1-11.32,0l-80-80A8,8,0,0,1,53.66,90.34L128,164.69l74.34-74.35a8,8,0,0,1,11.32,11.32Z"></path>
-            </svg>
-          </button>
-          <div class="faq-answer">
-            <div class="faq-answer-inner body-5">
-              Mọi tính năng cốt lõi bao gồm tu luyện, săn boss, thành lập tông môn và giao lưu đều miễn phí cho tất cả người dùng và máy chủ Discord.
-            </div>
-          </div>
-        </div>
-
-        <div class="faq-item">
-          <button class="faq-question title-3" aria-expanded="false">
-            <span>Làm cách nào để bình chọn và nhận quà từ Top.gg?</span>
-            <svg class="faq-chevron" width="20" height="20" viewBox="0 0 256 256" fill="currentColor">
-              <path d="M213.66,101.66l-80,80a8,8,0,0,1-11.32,0l-80-80A8,8,0,0,1,53.66,90.34L128,164.69l74.34-74.35a8,8,0,0,1,11.32,11.32Z"></path>
-            </svg>
-          </button>
-          <div class="faq-answer">
-            <div class="faq-answer-inner body-5">
-              Truy cập trang của Uyên Sư Muội trên Top.gg, đăng nhập tài khoản Discord và bấm nút Vote để nhận phúc lợi hằng ngày ngay trong bot.
-            </div>
-          </div>
-        </div>
-
-        <div class="faq-item">
-          <button class="faq-question title-3" aria-expanded="false">
-            <span>Dữ liệu tu vi có bị mất khi chuyển sang máy chủ khác không?</span>
-            <svg class="faq-chevron" width="20" height="20" viewBox="0 0 256 256" fill="currentColor">
-              <path d="M213.66,101.66l-80,80a8,8,0,0,1-11.32,0l-80-80A8,8,0,0,1,53.66,90.34L128,164.69l74.34-74.35a8,8,0,0,1,11.32,11.32Z"></path>
-            </svg>
-          </button>
-          <div class="faq-answer">
-            <div class="faq-answer-inner body-5">
-              Dữ liệu tu vi, linh căn và trang bị gắn liền với tài khoản Discord cá nhân của bạn, cho phép bạn tiếp tục hành trình tu đạo tại bất kỳ máy chủ nào có bot.
-            </div>
-          </div>
-        </div>
-
-        <div class="faq-item">
-          <button class="faq-question title-3" aria-expanded="false">
-            <span>Bot cần những quyền hạn gì khi được mời vào Discord?</span>
-            <svg class="faq-chevron" width="20" height="20" viewBox="0 0 256 256" fill="currentColor">
-              <path d="M213.66,101.66l-80,80a8,8,0,0,1-11.32,0l-80-80A8,8,0,0,1,53.66,90.34L128,164.69l74.34-74.35a8,8,0,0,1,11.32,11.32Z"></path>
-            </svg>
-          </button>
-          <div class="faq-answer">
-            <div class="faq-answer-inner body-5">
-              Uyên Sư Muội chỉ yêu cầu các quyền hạn cơ bản gồm gửi tin nhắn, đính kèm tệp hình ảnh và dùng lệnh ứng dụng để hiển thị giao diện tu tiên.
-            </div>
-          </div>
-        </div>
-
-        <div class="faq-item">
-          <button class="faq-question title-3" aria-expanded="false">
-            <span>Làm sao để liên hệ khi gặp lỗi hoặc cần hỗ trợ?</span>
-            <svg class="faq-chevron" width="20" height="20" viewBox="0 0 256 256" fill="currentColor">
-              <path d="M213.66,101.66l-80,80a8,8,0,0,1-11.32,0l-80-80A8,8,0,0,1,53.66,90.34L128,164.69l74.34-74.35a8,8,0,0,1,11.32,11.32Z"></path>
-            </svg>
-          </button>
-          <div class="faq-answer">
-            <div class="faq-answer-inner body-5">
-              Đạo hữu có thể tham gia trực tiếp máy chủ Discord hỗ trợ chính thức qua đường dẫn trên trang web để nhận giải đáp trực tiếp từ đội ngũ quản trị.
-            </div>
-          </div>
-        </div>
-
-        <div class="faq-item">
-          <button class="faq-question title-3" aria-expanded="false">
-            <span>Máy chủ nhỏ có thể sử dụng bot hiệu quả không?</span>
-            <svg class="faq-chevron" width="20" height="20" viewBox="0 0 256 256" fill="currentColor">
-              <path d="M213.66,101.66l-80,80a8,8,0,0,1-11.32,0l-80-80A8,8,0,0,1,53.66,90.34L128,164.69l74.34-74.35a8,8,0,0,1,11.32,11.32Z"></path>
-            </svg>
-          </button>
-          <div class="faq-answer">
-            <div class="faq-answer-inner body-5">
-              Hoàn toàn phù hợp. Bot hỗ trợ cả hoạt động tu luyện độc hành lẫn săn boss nhóm, giúp khuấy động không khí trò chuyện cho mọi quy mô máy chủ.
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Final CTA Section (A2) -->
-    <section class="final-cta-section container">
-      <div class="final-cta-box scroll-reveal">
-        <h2 class="heading-2" style="margin-bottom: var(--s-200);">
-          Sẵn sàng bắt đầu con đường tu đạo?
-        </h2>
-        <p class="body-2" style="color: var(--text-muted); margin-bottom: var(--s-400); max-width: 580px; margin-left: auto; margin-right: auto;">
-          Thêm Uyên Sư Muội vào máy chủ của bạn ngay hôm nay để mang thế giới tiên hiệp kỳ ảo đến với cộng đồng.
-        </p>
-        <div class="hero-actions">
-          <a href="https://discord.com/oauth2/authorize?client_id=1439814299907391498&scope=bot%20applications.commands&permissions=8"
-             class="interactive-btn btn-primary button-md" target="_blank" rel="noopener noreferrer">
-            Thêm bot vào Discord
-          </a>
-          <a href="https://discord.gg/XTPAAnubwZ"
-             class="interactive-btn btn-secondary button-md" target="_blank" rel="noopener noreferrer">
-            Gia nhập máy chủ hỗ trợ
-          </a>
-        </div>
+    <section id="hoi-dap" class="phan">
+      <header class="phan-dau lo">
+        <p class="phan-nhan">Hỏi đáp</p>
+        <h2>Câu hỏi thường gặp</h2>
+      </header>
+      <div class="hoi-dap lo">
+        <details>
+          <summary>Bot có mất phí không?</summary>
+          <p>Không. Ad không nhận donate dưới bất kỳ hình thức nào. Ai xin tiền nhân danh ad đều là giả mạo.</p>
+        </details>
+        <details>
+          <summary>Vì sao link mời xin quyền Quản trị viên?</summary>
+          <p>Bot cần tạo và dọn kênh tạm cho Ma Sói, chỉnh quyền xem kênh theo vai, cài kênh Confession và Chat Thế Giới. Thiếu quyền thì các tính năng này sẽ báo lỗi.</p>
+        </details>
+        <details>
+          <summary>Ván Ma Sói bị kẹt thì làm sao?</summary>
+          <p>Gõ <code class="lenh">/fixbug</code> để gỡ ván bị kẹt và dọn các kênh tạm.</p>
+        </details>
+        <details>
+          <summary>Xem toàn bộ lệnh ở đâu?</summary>
+          <p>Gõ <code class="lenh">/huongdan</code>, bot sẽ gửi ảnh hướng dẫn đầy đủ.</p>
+        </details>
+        <details>
+          <summary>Gặp lỗi hay muốn góp ý thì báo ở đâu?</summary>
+          <p>Ghé <a href="https://discord.gg/XTPAAnubwZ" target="_blank" rel="noopener">máy chủ hỗ trợ Vùng Đất Thánh</a>, đội ngũ sẽ trả lời ở đó.</p>
+        </details>
       </div>
     </section>
   </main>
 
-  <!-- Footer Section (B10) -->
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <div>
-        <p class="caption-1" style="color: var(--text-white); font-weight: 600;">Uyên Sư Muội</p>
-        <p class="caption-4" style="color: var(--text-dim); margin-top: var(--s-50);">
-          Bản quyền thuộc về Uyên Sư Muội Team. Không thuộc quyền sở hữu của Discord Inc.
-        </p>
+  <footer class="chan">
+    <canvas class="chan-canh" data-canh="dem" aria-hidden="true"></canvas>
+    <div class="chan-chu">
+      <h2>Sẵn sàng nhập môn?</h2>
+      <p>Mời Uyên Sư Muội về máy chủ, cùng đạo hữu tu tiên, săn sói và quậy minigame.</p>
+      <div class="dau-nut">
+        <a href="https://discord.com/oauth2/authorize?client_id=1439814299907391498&scope=bot%20applications.commands&permissions=8" class="nut nut-son" target="_blank" rel="noopener">Mời vào máy chủ</a>
+        <a href="https://discord.gg/XTPAAnubwZ" class="nut nut-sang" target="_blank" rel="noopener">Máy chủ hỗ trợ</a>
       </div>
-
-      <ul class="footer-links">
-        <li><a href="https://top.gg/bot/1439814299907391498" class="footer-link caption-2" target="_blank" rel="noopener noreferrer">Top.gg</a></li>
-        <li><a href="https://discord.gg/XTPAAnubwZ" class="footer-link caption-2" target="_blank" rel="noopener noreferrer">Discord Hỗ Trợ</a></li>
-        <li><a href="terms.html" class="footer-link caption-2">Điều khoản dịch vụ</a></li>
-        <li><a href="privacy.html" class="footer-link caption-2">Chính sách bảo mật</a></li>
-      </ul>
+      <nav class="chan-link" aria-label="Liên kết">
+        <a href="https://top.gg/vi/bot/1439814299907391498" target="_blank" rel="noopener">top.gg</a>
+        <a href="terms.html">Điều khoản dịch vụ</a>
+        <a href="privacy.html">Chính sách bảo mật</a>
+      </nav>
+      <p class="chan-nho">Uyên Sư Muội không thuộc quyền sở hữu của Discord Inc.</p>
     </div>
   </footer>
 
-  <script src="script.js"></script>
+  <script src="js/tranh.js"></script>
+  <script src="js/trang.js"></script>
 </body>
 </html>
