@@ -1,138 +1,90 @@
-/* Uyên Sư Muội — CSS trang top.gg, phong cách thủy mặc (mực, giấy, đỏ son, vàng nhạt).
-   Chỉ dùng thẻ chung (h1..h3, a, table, blockquote, code, img) nên không phụ thuộc tên lớp của top.gg. */
-@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Be+Vietnam+Pro:wght@400;600&display=swap');
+/* Uyên Sư Muội — CSS trang top.gg, phong cách thủy mặc (mực #26313b, đỏ son #b5323b, vàng nhạt #c8a25a).
+   Không dùng biến và @import vì top.gg có thể chặn hoặc bọc lại CSS người dùng. */
 
-:root {
-  --usm-ink: #26313b;
-  --usm-ink-soft: #4a4036;
-  --usm-red: #b5323b;
-  --usm-red-dark: #8e1e28;
-  --usm-gold: #c8a25a;
-  --usm-paper: rgba(250, 248, 242, 0.92);
-}
-
-/* Chữ toàn trang dễ đọc tiếng Việt */
-body,
-button,
-input {
-  font-family: 'Be Vietnam Pro', system-ui, sans-serif;
-}
-
-/* Tên bot và tiêu đề: chữ thư pháp màu mực */
 h1 {
-  font-family: 'Dancing Script', cursive !important;
-  font-weight: 700 !important;
-  color: var(--usm-ink) !important;
-  letter-spacing: 0.5px;
+  color: #26313b !important;
 }
 
 h2,
 h3 {
-  color: var(--usm-ink) !important;
-  font-weight: 600 !important;
+  color: #26313b !important;
 }
 
-/* Tiêu đề trong mô tả dài: vạch son bên trái, kẻ vàng bên dưới */
 h2 {
-  border-left: 4px solid var(--usm-red);
-  padding-left: 12px;
-  padding-bottom: 6px;
-  margin-top: 1.6em !important;
-  border-bottom: 1px solid rgba(200, 162, 90, 0.55);
+  border-left: 4px solid #b5323b !important;
+  padding-left: 12px !important;
+  padding-bottom: 6px !important;
+  border-bottom: 1px solid rgba(200, 162, 90, 0.55) !important;
 }
 
-h3 {
-  margin-top: 1.2em !important;
-}
-
-/* Liên kết đỏ son */
 a {
-  color: var(--usm-red);
-  text-decoration-color: rgba(181, 50, 59, 0.35);
+  color: #b5323b !important;
   text-underline-offset: 3px;
-  transition: color 0.15s ease;
 }
 
 a:hover {
-  color: var(--usm-red-dark);
+  color: #8e1e28 !important;
 }
 
-/* Ảnh trong mô tả: bo góc, đổ bóng nhẹ */
-p img,
-div[align='center'] img {
-  border-radius: 14px;
-  box-shadow: 0 8px 24px rgba(38, 49, 59, 0.16);
-  margin: 10px 0;
+img[src*='uyensumuoi.vercel.app'] {
+  border-radius: 14px !important;
+  box-shadow: 0 8px 24px rgba(38, 49, 59, 0.16) !important;
 }
 
-/* Khung cảnh báo (blockquote): giấy đỏ son */
 blockquote {
-  background: rgba(181, 50, 59, 0.07);
-  border-left: 4px solid var(--usm-red) !important;
-  border-radius: 10px;
+  background: rgba(181, 50, 59, 0.07) !important;
+  border-left: 4px solid #b5323b !important;
+  border-radius: 10px !important;
   padding: 12px 16px !important;
-  margin: 16px 0 !important;
-  color: var(--usm-ink-soft);
+  color: #4a4036 !important;
 }
 
 blockquote strong {
-  color: var(--usm-red-dark);
+  color: #8e1e28 !important;
 }
 
-/* Bảng lệnh: nền giấy, kẻ vàng */
 table {
-  width: 100%;
+  width: 100% !important;
   border-collapse: separate !important;
-  border-spacing: 0;
-  background: var(--usm-paper);
-  border: 1px solid rgba(200, 162, 90, 0.6);
-  border-radius: 12px;
-  overflow: hidden;
-  margin: 14px 0 !important;
+  border-spacing: 0 !important;
+  background: rgba(250, 248, 242, 0.92) !important;
+  border: 1px solid rgba(200, 162, 90, 0.6) !important;
+  border-radius: 12px !important;
+  overflow: hidden !important;
 }
 
 th {
-  background: var(--usm-ink) !important;
+  background: #26313b !important;
   color: #f6efe2 !important;
-  font-weight: 600;
-  text-align: left;
+  text-align: left !important;
   padding: 10px 14px !important;
 }
 
 td {
   padding: 10px 14px !important;
   border-top: 1px solid rgba(200, 162, 90, 0.35) !important;
-  color: var(--usm-ink-soft);
-  vertical-align: top;
+  color: #4a4036 !important;
+  vertical-align: top !important;
 }
 
 tr:nth-child(even) td {
-  background: rgba(200, 162, 90, 0.07);
+  background: rgba(200, 162, 90, 0.07) !important;
 }
 
-/* Lệnh gạch chéo: viên mực */
 code {
-  background: var(--usm-ink) !important;
+  background: #26313b !important;
   color: #f6efe2 !important;
-  border-radius: 999px;
+  border-radius: 999px !important;
   padding: 2px 10px !important;
-  font-size: 0.9em;
-  white-space: nowrap;
+  white-space: nowrap !important;
 }
 
-/* Danh sách: chấm son */
 li::marker {
-  color: var(--usm-red);
+  color: #b5323b;
 }
 
-/* Đường kẻ ngang: vàng nhạt */
 hr {
   border: none !important;
-  height: 1px;
-  background: linear-gradient(90deg, transparent, var(--usm-gold), transparent);
-}
-
-/* Chữ được chọn */
-::selection {
-  background: rgba(181, 50, 59, 0.2);
+  height: 1px !important;
+  background: linear-gradient(90deg, transparent, #c8a25a, transparent) !important;
 }
