@@ -4,9 +4,9 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Uyên Sư Muội · Bot tiên hiệp cho Discord: Tu Tiên, Ma Sói, Minigame</title>
-  <meta name="description" content="Uyên Sư Muội là bot tiên hiệp cho máy chủ Discord: Tu Tiên cày mỗi ngày, Ma Sói có bot làm quản trò, 6 minigame chơi nhóm, Chat Thế Giới và Confession ẩn danh.">
+  <meta name="description" content="Uyên Sư Muội là bot tiên hiệp cho máy chủ Discord: Tu Tiên cày mỗi ngày, Ma Sói có bot làm quản trò, 9 minigame chơi nhóm (dòng Mèo và dòng Chó), gõ nhanh chữ u, Chat Thế Giới và Confession ẩn danh.">
   <meta property="og:title" content="Uyên Sư Muội · Bot tiên hiệp cho Discord">
-  <meta property="og:description" content="Tu Tiên, Ma Sói, 6 minigame chơi nhóm. Chơi bằng lệnh gạch chéo, giao diện là ảnh vẽ riêng.">
+  <meta property="og:description" content="Tu Tiên, Ma Sói, 9 minigame chơi nhóm. Chơi bằng lệnh gạch chéo hoặc gõ nhanh chữ u, giao diện là ảnh vẽ riêng.">
   <meta property="og:image" content="https://uyensumuoi.vercel.app/img/og.png">
   <meta property="og:url" content="https://uyensumuoi.vercel.app/">
   <meta property="og:type" content="website">
@@ -30,6 +30,7 @@
     </a>
     <nav class="thanh-menu" aria-label="Điều hướng chính">
       <a href="#tro-choi">Trò chơi</a>
+      <a href="#go-nhanh">Gõ nhanh</a>
       <a href="#tien-ich">Tiện ích</a>
       <a href="#bat-dau">Bắt đầu</a>
       <a href="#hoi-dap">Hỏi đáp</a>
@@ -44,7 +45,7 @@
       <p class="nhan">Bot tiên hiệp cho máy chủ Discord</p>
       <h1>Uyên Sư Muội <canvas class="an" data-seal="仙" aria-hidden="true"></canvas></h1>
       <p class="dau-phu">Tu Tiên <i>·</i> Ma Sói <i>·</i> Minigame</p>
-      <p class="dau-mo">Một bot gồm đủ Tu Tiên cày mỗi ngày, Ma Sói có bot làm quản trò và 6 minigame chơi nhóm. Mọi thứ chơi bằng lệnh gạch chéo, giao diện là ảnh vẽ riêng.</p>
+      <p class="dau-mo">Một bot gồm đủ Tu Tiên cày mỗi ngày, Ma Sói có bot làm quản trò và 9 minigame chơi nhóm. Chơi bằng lệnh gạch chéo hoặc gõ nhanh chữ <b>u</b> như <code>utt</code>, <code>ums</code>, giao diện là ảnh vẽ riêng.</p>
       <div class="dau-nut">
         <a href="https://discord.com/oauth2/authorize?client_id=1439814299907391498&scope=bot%20applications.commands&permissions=8" class="nut nut-son" target="_blank" rel="noopener">Mời vào máy chủ</a>
         <a href="https://discord.gg/XTPAAnubwZ" class="nut nut-muc" target="_blank" rel="noopener">Máy chủ hỗ trợ</a>
@@ -95,16 +96,44 @@
 
     <section class="phan phan-nen">
       <header class="phan-dau lo">
-        <p class="phan-nhan">Minigame</p>
+        <p class="phan-nhan">Minigame Mèo · tiền Xu</p>
         <h2>Chơi cùng bạn bè</h2>
       </header>
       <div class="luoi-nho">
-        <article class="the lo"><canvas class="bieu" data-emb="dovui" aria-hidden="true"></canvas><h3>Đố Vui</h3><p>7 chủ đề, 20 câu mỗi ngày, Bảng Vàng Thi Đua và Nhà Sách đồ trang trí.</p><code class="lenh">/dovui</code></article>
-        <article class="the lo"><canvas class="bieu" data-emb="noihaylam" aria-hidden="true"></canvas><h3>Nói Hay Làm</h3><p>Tiệc Quay Chai, tự chọn Nói Thật hay Dám Làm, có Bảng Gan Dạ.</p><code class="lenh">/noihaylam</code></article>
-        <article class="the lo"><canvas class="bieu" data-emb="cotyphu" aria-hidden="true"></canvas><h3>Cờ Tỷ Phú</h3><p>Du lịch 34 tỉnh thành, mua đất, xây Resort, ai giàu nhất là Tỷ Phú.</p><code class="lenh">/cotyphu</code></article>
-        <article class="the lo"><canvas class="bieu" data-emb="meochan" aria-hidden="true"></canvas><h3>Mèo Chan</h3><p>Đánh bài mèo, Đại Ca quạu quá 10 thì bị chan, trụ cuối là Trùm Chan.</p><code class="lenh">/meochan</code></article>
-        <article class="the lo"><canvas class="bieu" data-emb="daomeo" aria-hidden="true"></canvas><h3>Đảo Mèo</h3><p>4 đến 12 mèo sinh tồn, gom cá, nước, gỗ, đóng bè trước khi bão tới.</p><code class="lenh">/daomeo</code></article>
-        <article class="the lo"><canvas class="bieu" data-emb="bangmeo" aria-hidden="true"></canvas><h3>Băng Mèo Phố</h3><p>Xây băng đàn em, hạ 3 trùm hoặc gom đủ 5 hội để làm Trùm Hẻm.</p><code class="lenh">/bangmeo</code></article>
+        <article class="the lo"><canvas class="bieu" data-emb="dovui" aria-hidden="true"></canvas><h3>Đố Vui</h3><p>7 chủ đề, 20 câu mỗi ngày, Bảng Vàng Thi Đua và Nhà Sách đồ trang trí.</p><code class="lenh">/dovui · udv</code></article>
+        <article class="the lo"><canvas class="bieu" data-emb="noihaylam" aria-hidden="true"></canvas><h3>Nói Hay Làm</h3><p>Tiệc Quay Chai, tự chọn Nói Thật hay Dám Làm, có Bảng Gan Dạ.</p><code class="lenh">/noihaylam · unhl</code></article>
+        <article class="the lo"><canvas class="bieu" data-emb="cotyphu" aria-hidden="true"></canvas><h3>Cờ Tỷ Phú</h3><p>Du lịch 34 tỉnh thành, mua đất, xây Resort, ai giàu nhất là Tỷ Phú.</p><code class="lenh">/cotyphu · uctp</code></article>
+        <article class="the lo"><canvas class="bieu" data-emb="meochan" aria-hidden="true"></canvas><h3>Mèo Chan</h3><p>Đánh bài mèo, Đại Ca quạu quá 10 thì bị chan, trụ cuối là Trùm Chan.</p><code class="lenh">/meochan · umc</code></article>
+        <article class="the lo"><canvas class="bieu" data-emb="daomeo" aria-hidden="true"></canvas><h3>Đảo Mèo</h3><p>4 đến 12 mèo sinh tồn, gom cá, nước, gỗ, đóng bè trước khi bão tới.</p><code class="lenh">/daomeo · udm</code></article>
+        <article class="the lo"><canvas class="bieu" data-emb="bangmeo" aria-hidden="true"></canvas><h3>Băng Mèo Phố</h3><p>Xây băng đàn em, hạ 3 trùm hoặc gom đủ 5 hội để làm Trùm Hẻm.</p><code class="lenh">/bangmeo · ubm</code></article>
+        <article class="the lo"><canvas class="bieu" data-emb="chocameo" aria-hidden="true"></canvas><h3>Chợ Cá Mèo</h3><p>Úp lá cá, ai gom ít xương nhất thắng, có Bảng Vua Chợ.</p><code class="lenh">/chocameo · uccm</code></article>
+      </div>
+    </section>
+
+    <section class="phan">
+      <header class="phan-dau lo">
+        <p class="phan-nhan">Minigame Chó · tiền Bánh Quy</p>
+        <h2>Dòng game mới của xóm chó</h2>
+      </header>
+      <div class="luoi-nho luoi-hai">
+        <article class="the lo"><canvas class="bieu" data-emb="baigaugau" aria-hidden="true"></canvas><h3>Bài Gâu Gâu</h3><p>2 đến 6 người đánh bài chó trùng màu trùng số. Phạt dồn, thả bầy lá cùng số, Chó Đổi Chủ; hết bài trước thắng, thiếu người thì thêm máy.</p><code class="lenh">/baigaugau · ubgg</code></article>
+        <article class="the lo"><canvas class="bieu" data-emb="dogker" aria-hidden="true"></canvas><h3>Dogker</h3><p>Poker của xóm chó: mua vào 100, 200 hoặc 500 Bánh Quy, có hũ phụ khi tất tay. Bàn chơi vui dùng phỉnh ảo, thêm máy được.</p><code class="lenh">/dogker · udk</code></article>
+      </div>
+      <p class="ghi-chu lo">Bánh Quy dùng chung cho cả dòng Chó: cược bàn, mua chó đại diện, danh hiệu, mặt sau lá bài, khăn trải bàn ở Cửa Hàng Chó.</p>
+    </section>
+
+    <section id="go-nhanh" class="phan phan-nen">
+      <header class="phan-dau lo">
+        <p class="phan-nhan">Gõ nhanh</p>
+        <h2>Chữ u là đủ</h2>
+      </header>
+      <div class="go-nhanh lo">
+        <img src="topgg/kho_game.png" alt="Kho game: Tu Tiên, Ma Sói, Minigame Mèo, Minigame Chó, mỗi nhóm một loại tiền" loading="lazy" width="1120" height="714">
+        <ul>
+          <li>Gõ <b>u + tên trò</b>, không cần dấu gạch chéo, không phân biệt hoa thường: <code class="lenh">utt</code> <code class="lenh">u tutien</code> <code class="lenh">UMS</code> đều được.</li>
+          <li>Thêm tham số phía sau như lệnh thường: <code class="lenh">utt @bạn</code> xem nhân vật, <code class="lenh">ubgg 50</code> mở bàn cược 50.</li>
+          <li>Gõ <code class="lenh">ugame</code> (hoặc <code class="lenh">/game</code>) mở <b>Kho game</b>: mỗi nhóm một banner kèm loại tiền riêng, bấm banner để xem trò, chọn trò là mở ngay.</li>
+        </ul>
       </div>
     </section>
 
@@ -116,6 +145,7 @@
       <dl class="tien-ich lo">
         <div><dt><code class="lenh">/chatthegioi</code></dt><dd>Nối một kênh vào Chat Thế Giới, trò chuyện với người chơi ở các máy chủ khác.</dd></div>
         <div><dt><code class="lenh">/confession</code></dt><dd>Cài kênh Confession gửi ẩn danh, có kênh duyệt bài.</dd></div>
+        <div><dt><code class="lenh">/game</code></dt><dd>Kho game: xem mọi trò theo nhóm và loại tiền, chọn là mở (gõ nhanh <code>ugame</code>).</dd></div>
         <div><dt><code class="lenh">/bangxephang</code></dt><dd>Bảng xếp hạng Ma Sói, Cờ Tỷ Phú, Mèo Chan, Đảo Mèo.</dd></div>
         <div><dt><code class="lenh">/fixbug</code></dt><dd>Gỡ ván Ma Sói bị kẹt và dọn kênh tạm.</dd></div>
         <div><dt><code class="lenh">/huongdan</code></dt><dd>Ảnh hướng dẫn toàn bộ lệnh.</dd></div>
@@ -131,8 +161,8 @@
       </header>
       <ol class="buoc">
         <li class="lo"><span class="buoc-so">1</span><h3>Mời bot</h3><p><a href="https://discord.com/oauth2/authorize?client_id=1439814299907391498&scope=bot%20applications.commands&permissions=8" target="_blank" rel="noopener">Mời Uyên Sư Muội</a> vào máy chủ của bạn.</p></li>
-        <li class="lo"><span class="buoc-so">2</span><h3>Xem lệnh</h3><p>Gõ <code class="lenh">/huongdan</code> để xem toàn bộ lệnh.</p></li>
-        <li class="lo"><span class="buoc-so">3</span><h3>Vào chơi</h3><p>Gõ <code class="lenh">/tutien</code> để nhập môn, hoặc <code class="lenh">/masoi</code> để rủ cả kênh vào một ván.</p></li>
+        <li class="lo"><span class="buoc-so">2</span><h3>Xem trò</h3><p>Gõ <code class="lenh">ugame</code> mở Kho game, hoặc <code class="lenh">/huongdan</code> xem toàn bộ lệnh.</p></li>
+        <li class="lo"><span class="buoc-so">3</span><h3>Vào chơi</h3><p>Gõ <code class="lenh">utt</code> để nhập môn Tu Tiên, <code class="lenh">ums</code> rủ cả kênh vào Ma Sói, hoặc <code class="lenh">ubgg</code> đánh Bài Gâu Gâu.</p></li>
       </ol>
     </section>
 
@@ -153,6 +183,10 @@
         <details>
           <summary>Ván Ma Sói bị kẹt thì làm sao?</summary>
           <p>Gõ <code class="lenh">/fixbug</code> để gỡ ván bị kẹt và dọn các kênh tạm.</p>
+        </details>
+        <details>
+          <summary>Gõ nhanh chữ u là gì?</summary>
+          <p>Thay vì gõ lệnh gạch chéo, bạn gõ chữ <b>u</b> rồi tên trò hoặc chữ tắt, ví dụ <code class="lenh">utt</code> (Tu Tiên), <code class="lenh">ums</code> (Ma Sói), <code class="lenh">udk</code> (Dogker). Gõ <code class="lenh">ugame</code> để xem hết các trò.</p>
         </details>
         <details>
           <summary>Xem toàn bộ lệnh ở đâu?</summary>

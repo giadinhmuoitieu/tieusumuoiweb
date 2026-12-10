@@ -153,6 +153,16 @@ b, strong { font-weight: 600; }
   background: var(--muc); color: #f6efe2; padding: 3px 14px; border-radius: 999px; white-space: nowrap;
 }
 
+/* ---------- minigame Chó, gõ nhanh ---------- */
+.luoi-hai { grid-template-columns: repeat(2, 1fr); max-width: 820px; margin-inline: auto; }
+.ghi-chu { max-width: 820px; margin: 22px auto 0; text-align: center; color: #4a4036; font-size: 16px; }
+.go-nhanh { display: grid; grid-template-columns: 1.15fr 1fr; gap: 34px; align-items: center; }
+.go-nhanh img { width: 100%; height: auto; border-radius: 16px; box-shadow: 0 10px 30px rgba(38, 49, 59, .2); }
+.go-nhanh ul { list-style: none; display: grid; gap: 16px; }
+.go-nhanh li { position: relative; padding-left: 24px; color: #3a3836; font-size: 16px; line-height: 1.9; }
+.go-nhanh li::before { content: ''; position: absolute; left: 4px; top: .8em; width: 8px; height: 8px; background: var(--son); transform: rotate(45deg); }
+@media (min-width: 901px) { .luoi-nho:not(.luoi-hai) > .the:last-child:nth-child(3n+1) { grid-column: 2; } }
+
 /* ---------- tiện ích ---------- */
 .tien-ich { max-width: 820px; display: grid; gap: 2px; background: rgba(38, 49, 59, .12); border-radius: 14px; overflow: hidden; box-shadow: 0 6px 22px rgba(38, 49, 59, .08); }
 .tien-ich > div { display: grid; grid-template-columns: 190px 1fr; gap: 20px; align-items: center; padding: 18px 26px; background: rgba(251, 249, 244, .96); transition: background-color .25s ease; }
@@ -219,6 +229,7 @@ b, strong { font-weight: 600; }
 @media (max-width: 900px) {
   .luoi-lon { grid-template-columns: 1fr; }
   .luoi-nho { grid-template-columns: repeat(2, 1fr); }
+  .go-nhanh { grid-template-columns: 1fr; }
   .buoc { grid-template-columns: 1fr; gap: 34px; }
   .thanh-mo { display: flex; }
   .thanh-menu {
